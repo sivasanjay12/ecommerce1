@@ -271,7 +271,7 @@ export default function App() {
   };
 
   return (
-    <Router>
+    <Router basename = "/ecommerce1">
       <div className="app-container">
         <Navbar user={user} onLogout={handleLogout} />
         <div className="main-content">

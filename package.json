@@ -5,19 +5,20 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://sivasanjay12.github.io/react_project",
+  "homepage": "https://github.com/sivasanjay12/ecommerce1.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-"deploy": "gh-pages -d build"
+"deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "axios": "^1.12.2",
     "bootstrap": "^5.3.8",
     "react": "^19.1.1",
+    
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.1.1",
     "react-router-bootstrap": "^0.26.3",
